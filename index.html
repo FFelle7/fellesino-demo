@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Fellesino · A full-stack game project by FFelle7</title>
+		<meta
+			name="description"
+			content="Explore a SvelteKit card room built with TypeScript, Three.js and PostgreSQL. Play a round of Mines in your browser."
+		/>
+		<link rel="icon" href="./assets/favicon-B-bgChwf.svg" />
+		<script type="module" crossorigin src="./assets/style-Ch8fHb76.js"></script>
+		<link rel="stylesheet" crossorigin href="./assets/style-C9iYIbKw.css">
+	</head>
+	<body class="folio">
+		<nav>
+			<strong>♠　Fellesino</strong><a href="https://github.com/FFelle7">FFelle7 on GitHub ↗</a>
+		</nav>
+		<main>
+			<section>
+				<div>
+					<small>01　 /　 Full-stack project</small>
+					<h1>Fellesino</h1>
+					<p>
+						I built a virtual card room with SvelteKit and TypeScript. Try Mines in your browser
+						with 1,000 practice coins. No account required.
+					</p>
+					<a class="cta" href="./mines.html">Play Mines　↗</a>
+				</div>
+				<figure>
+					<a href="./assets/lobby-BSXyqKMG.png" target="_blank" rel="noopener"
+						><img
+							src="./assets/lobby-BSXyqKMG.png"
+							width="1366"
+							height="880"
+							alt="Open the full lobby screenshot with 3D cards and chips"
+					/></a>
+					<figcaption>The lobby · Three.js</figcaption>
+				</figure>
+			</section>
+			<section>
+				<div>
+					<small>02　 /　 Game logic</small>
+					<h2>One more tile?</h2>
+					<p>
+						With three bombs on a 25-tile board, your first pick has an 88% chance of finding a
+						diamond. Each safe pick changes the odds. I used the same TypeScript rules for practice
+						rounds and saved games.
+					</p>
+					<a href="./mines.html">Try a round →</a>
+				</div>
+				<figure>
+					<a href="./assets/mines-DlkVLRps.png" target="_blank" rel="noopener"
+						><img
+							src="./assets/mines-DlkVLRps.png"
+							width="1366"
+							height="880"
+							loading="lazy"
+							alt="Open the completed Mines board screenshot showing hidden diamonds and bombs"
+					/></a>
+					<figcaption>Mines · Svelte 5</figcaption>
+				</figure>
+			</section>
+			<article>
+				<small>03　 /　 Behind the scenes</small>
+				<h2>Saving a round</h2>
+				<p>
+					In the full app, the server keeps bomb locations hidden until the round ends. A PostgreSQL
+					transaction saves the board and coin balance together, so clicking Collect twice can only
+					pay out once.
+				</p>
+				<p>
+					This demo runs entirely in your browser. Leaving the game resets your practice balance.
+					Coins have no cash value.
+				</p>
+			</article>
+		</main>
+	</body>
+</html>
